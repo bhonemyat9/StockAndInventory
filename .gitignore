@@ -1,0 +1,7 @@
+/vendor
+/node_modules
+/.env
+/public/build
+/storage/*.key
+/database/stockpilot-demo.sqlite
+/.phpunit.result.cache
